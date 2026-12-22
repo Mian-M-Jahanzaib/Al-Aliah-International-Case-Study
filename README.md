@@ -1,6 +1,6 @@
 # Al Aliah International — Property Management System
 
-> A fully offline-first desktop application built for Al Aliah International, a Dubai-based real estate client, to manage a 31-unit mixed-use building including apartments, offices, and retail units.
+> A fully offline-first desktop application built for Al Aliah International, an Abu Dhabi-based real estate client, to manage a 30+ unit mixed-use building including apartments, offices, and retail units.
 
 **Type:** Client Project (Freelance) · Desktop Application  
 **Timeline:** March 2026 – May 2026  
@@ -13,7 +13,7 @@
 
 ## The Problem
 
-The client managed a 31-unit mixed-use property in Dubai with no centralized system — tenant records, contracts, payments, and legal documents were tracked manually. They needed a reliable, secure desktop solution that:
+The client managed a 30+ unit mixed-use property in Abu Dhabi with no centralized system — tenant records, contracts, payments, and legal documents were tracked manually. They needed a reliable, secure desktop solution that:
 
 - Worked **completely offline** (no cloud dependency, no subscription)
 - Could be used by non-technical staff
@@ -65,7 +65,7 @@ A full-featured property management desktop application covering every aspect of
 
 ### Dashboard — Live Overview
 ![Dashboard](./screenshots/dashboard.jpg)
-*Real-time property status: 31 units, 25 occupied, 29 tenants, 25 active contracts. Alerts for expiring leases, bounced cheques, and pending refunds.*
+*Real-time property status: 31 units, 25 occupied, 29 tenants, 25 active contracts. Alerts for expiring leases, bounced cheques, and pending refunds. The system also keeps details of tenants' family members, so it holds records for 100+ people.*
 
 ---
 
@@ -84,7 +84,7 @@ The application's data model is complex — units, tenants, contracts, and payme
 
 ## Outcome
 
-- Delivered a fully production-ready system managing a live 31-unit property in Dubai
+- Delivered a fully production-ready system managing a live 30+ unit property in Abu Dhabi
 - Reduced manual paperwork through 5+ automated document generation modules
 - Client actively uses the system for daily operations including rent tracking, contract management, and document printing
 - System extended with new modules post-launch based on ongoing client requests
@@ -99,7 +99,6 @@ The application's data model is complex — units, tenants, contracts, and payme
 > — Admin Manager, Al Aliah International (via Upwork)
 
 - [See verified review on my Upwork profile](https://www.upwork.com/freelancers/~0156dbf67a8031770f)
-- [See the review on LinkedIn](https://lnkd.in/p/d-iBnbE3)
 
 ---
 
@@ -110,10 +109,3 @@ This was my first fully independent client project — from initial requirements
 - Real clients come with unstructured requirements. Translating business needs into technical architecture is a skill in itself.
 - Offline-first architecture introduces unique challenges around data portability, backup, and access control that cloud-based apps don't face.
 - A production system is never "done" — building for extensibility from day one matters.
-
----
-
-## Related
-
-- [LinkedIn Post — Project Milestone & Lessons Learned](https://www.linkedin.com/posts/mian-m-jahanzaib_softwareengineering-development-freelancing-ugcPost-7460764983811866625-SY6s/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFj5BbwBwBvyrUEzbEBI-P4N4Yw01NZRONM)
-- [Portfolio](https://mian-m-jahanzaib.github.io)
