@@ -65,7 +65,7 @@ A full-featured property management desktop application covering every aspect of
 
 ### Dashboard — Live Overview
 ![Dashboard](./screenshots/dashboard.jpg)
-*Real-time property status: 31 units, 25 occupied, 29 tenants, 25 active contracts. Alerts for expiring leases, bounced cheques, and pending refunds. The system also keeps details of tenants' family members, so it holds records for 100+ people.*
+*Property status at a glance, with alerts for expiring leases, bounced cheques, and pending refunds. Shown with demo data to protect tenant privacy. The system also keeps details of tenants' family members, so it holds records for 100+ people.*
 
 ---
 
